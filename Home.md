@@ -24,10 +24,13 @@ The expected time involved in each major component is:
  
 Multithreading:
 - 5 – 10 hours
+
 Pathfinding:
 - 10 – 15 hours
+
 GUI:
 - 25 – 30 hours
+
 Total:
 - 40 – 55 hours
  
@@ -76,8 +79,6 @@ Features
 - Add comparison to sequential pathfinding
 - Random maze generation
 - Different user interaction
-Media
-
 
 
 
