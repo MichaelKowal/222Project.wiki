@@ -1,7 +1,9 @@
  
-Jacob Johnson, 230126013
-Michael Kowal, 230110851
-Graeme Morgan, 230130169
+Jacob Johnson
+
+Michael Kowal
+
+Graeme Morgan
  
 There and Back Again: A Robot’s Tale by Concurrent Programming Students
 Overview
