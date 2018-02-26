@@ -5,7 +5,7 @@ Michael Kowal
 
 Graeme Morgan
  
-##There and Back Again: A Robot’s Tale by Concurrent Programming Students
+##There and Back Again: A Robot’s Tale by Concurrent Programming Students##
 
 #Overview
  
