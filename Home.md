@@ -24,11 +24,11 @@ The expected time involved in each major component is:
  
 Multithreading:
 - 5 – 10 hours
-Pathfinding
+Pathfinding:
 - 10 – 15 hours
-GUI
+GUI:
 - 25 – 30 hours
-Total
+Total:
 - 40 – 55 hours
  
 Possible Issues
